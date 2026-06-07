@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyForge Pro | Premium Mechanical Keyboard</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sticky-cart-bar" id="stickyCartBar">
+        <div class="container sticky-cart-inner">
+            <div class="sticky-product-info">
+                <div class="sticky-img" style="background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);"></div>
+                <div>
+                    <h3 class="sticky-title">KeyForge Pro</h3>
+                    <p class="sticky-price">$249.00</p>
+                </div>
+            </div>
+            <button class="btn btn-primary" id="stickyAddToCartBtn">Add to Cart</button>
+        </div>
+    </div>
+
+    <main class="container product-layout">
+        
+        <div class="product-gallery">
+            <div class="main-image-container">
+                <div class="main-image" id="mainImage" style="background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);">
+                    <span class="placeholder-text">Midnight Black</span>
+                </div>
+            </div>
+            <div class="thumbnail-list" id="thumbnailList">
+                <div class="thumbnail active" data-color="Midnight Black" style="background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);"></div>
+                <div class="thumbnail" data-color="Lunar White" style="background: linear-gradient(135deg, #f0f0f0 0%, #d4d4d4 100%);"></div>
+                <div class="thumbnail" data-color="Amber Glow" style="background: linear-gradient(135deg, #F59E0B 0%, #B45309 100%);"></div>
+                <div class="thumbnail" data-color="Detail Shot" style="background: linear-gradient(135deg, #4b5563 0%, #1f2937 100%);"></div>
+            </div>
+        </div>
+
+        <div class="product-info">
+            <div class="breadcrumbs">
+                <a href="#">Home</a> / <a href="#">Keyboards</a> / <span>KeyForge Pro</span>
+            </div>
+
+            <h1 class="product-title">KeyForge Pro</h1>
+            
+            <div class="product-rating">
+                <div class="stars">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <span class="review-count">128 Reviews</span>
+            </div>
+
+            <div class="product-price-wrapper">
+                <span class="current-price">$249.00</span>
+                <span class="original-price">$299.00</span>
+                <span class="badge">Save $50</span>
+            </div>
+
+            <p class="product-description">
+                Experience the pinnacle of typing with the KeyForge Pro. Machined from a solid block of aerospace-grade aluminum, featuring hot-swappable switches and per-key RGB illumination.
+            </p>
+
+            <div class="variant-section">
+                <div class="variant-label">
+                    <span>Color</span>
+                    <span class="selected-value" id="colorDisplay">Midnight Black</span>
+                </div>
+                <div class="color-options" id="colorSelector">
+                    <button class="color-swatch active" data-color="Midnight Black" style="background: #1C1917;" aria-label="Midnight Black"></button>
+                    <button class="color-swatch" data-color="Lunar White" style="background: #FAFAF9;" aria-label="Lunar White"></button>
+                    <button class="color-swatch" data-color="Amber Glow" style="background: #F59E0B;" aria-label="Amber Glow"></button>
+                </div>
+            </div>
+
+            <div class="variant-section">
+                <div class="variant-label">
+                    <span>Switch Type</span>
+                </div>
+                <div class="switch-options" id="switchSelector">
+                    <button class="switch-btn active" data-switch="Linear">
+                        Linear <span class="shortcut">Smooth & Quiet</span>
+                    </button>
+                    <button class="switch-btn" data-switch="Tactile">
+                        Tactile <span class="shortcut">Noticeable Bump</span>
+                    </button>
+                    <button class="switch-btn" data-switch="Clicky">
+                        Clicky <span class="shortcut">Audible Click</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="action-section">
+                <div class="qty-selector">
+                    <button id="qtyMinus" aria-label="Decrease quantity">−</button>
+                    <input type="number" id="qtyInput" value="1" min="1" max="10" readonly>
+                    <button id="qtyPlus" aria-label="Increase quantity">+</button>
+                </div>
+                
+                <button class="btn btn-primary btn-cart" id="mainAddToCartBtn">
+                    <span class="btn-text">Add to Cart</span>
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </button>
+
+                <button class="btn-wishlist" id="wishlistBtn" aria-label="Add to wishlist">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                </button>
+            </div>
+
+            <div class="trust-badges">
+                <div class="trust-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    Secure Checkout
+                </div>
+                <div class="trust-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+                    Free Global Shipping
+                </div>
+                <div class="trust-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M2.13 15.57a9 9 0 1 0 3.84-10.36L2 2"></path></svg>
+                    30-Day Returns
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="tab-section">
+        <div class="container">
+            <div class="tab-headers" id="tabHeaders">
+                <button class="tab-btn active" data-target="descTab">Description</button>
+                <button class="tab-btn" data-target="specTab">Specifications</button>
+                <button class="tab-btn" data-target="reviewTab">Reviews (128)</button>
+            </div>
+
+            <div class="tab-content">
+                <div class="tab-pane active" id="descTab">
+                    <h2>Engineered for Perfection</h2>
+                    <p>The KeyForge Pro represents the culmination of years of mechanical keyboard research and development. We started with a solid block of aerospace-grade aluminum, CNC machined to microscopic tolerances to ensure a flex-free typing experience.</p>
+                    <p>Underneath every keycap lies a hot-swappable PCB, allowing you to change your switches without ever touching a soldering iron. Combined with our custom double-shot PBT keycaps, the KeyForge Pro isn't just a keyboard—it's a precision instrument built to last a lifetime.</p>
+                </div>
+
+                <div class="tab-pane" id="specTab">
+                    <table class="spec-table">
+                        <tbody>
+                            <tr>
+                                <th>Chassis Material</th>
+                                <td>CNC Machined 6061 Aluminum</td>
+                            </tr>
+                            <tr>
+                                <th>Mounting Style</th>
+                                <td>Gasket Mount with Poron Dampening</td>
+                            </tr>
+                            <tr>
+                                <th>Keycaps</th>
+                                <td>Double-shot PBT (Cherry Profile)</td>
+                            </tr>
+                            <tr>
+                                <th>Connectivity</th>
+                                <td>USB-C Wired, Bluetooth 5.1, 2.4GHz Wireless</td>
+                            </tr>
+                            <tr>
+                                <th>Battery Life</th>
+                                <td>Up to 200 hours (RGB off)</td>
+                            </tr>
+                            <tr>
+                                <th>Weight</th>
+                                <td>1.8 kg (3.9 lbs)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="tab-pane" id="reviewTab">
+                    <div class="reviews-grid">
+                        
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="avatar">MK</div>
+                                    <div>
+                                        <h4 class="reviewer-name">Marcus K.</h4>
+                                        <span class="verified-badge">
+                                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                            Verified Buyer
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="stars">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                </div>
+                            </div>
+                            <h5 class="review-title">Absolutely incredible build quality</h5>
+                            <p class="review-body">I've owned dozens of custom boards, but the KeyForge Pro takes the cake. The aluminum chassis is flawless, and the tactile switches have the perfect amount of resistance. Worth every penny.</p>
+                            <span class="review-date">October 12, 2025</span>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="avatar">SL</div>
+                                    <div>
+                                        <h4 class="reviewer-name">Sarah L.</h4>
+                                        <span class="verified-badge">
+                                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                            Verified Buyer
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="stars">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                </div>
+                            </div>
+                            <h5 class="review-title">Best keyboard for coding</h5>
+                            <p class="review-body">The Lunar White colorway looks stunning on my desk. I went with the Linear switches, and the typing experience is buttery smooth without bothering my coworkers on Zoom calls.</p>
+                            <span class="review-date">September 28, 2025</span>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="avatar">JP</div>
+                                    <div>
+                                        <h4 class="reviewer-name">James P.</h4>
+                                        <span class="verified-badge">
+                                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                                            Verified Buyer
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="stars">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="#E5E7EB"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                </div>
+                            </div>
+                            <h5 class="review-title">Heavy, but premium</h5>
+                            <p class="review-body">This thing is a tank. The software took a few minutes to figure out for setting up my macros, but otherwise, it's a 10/10 product. Highly recommend the Amber Glow version.</p>
+                            <span class="review-date">August 15, 2025</span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
